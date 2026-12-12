@@ -1,0 +1,25 @@
+{
+  "packageId": "__PACKAGE__",
+  "host": "__HOST__",
+  "name": "WorkHub",
+  "launcherName": "WorkHub",
+  "display": "standalone",
+  "themeColor": "#0f5a35",
+  "themeColorDark": "#0f5a35",
+  "navigationColor": "#0f5a35",
+  "backgroundColor": "#f1f3f2",
+  "startUrl": "/",
+  "iconUrl": "https://__HOST__/icon-512.png",
+  "maskableIconUrl": "https://__HOST__/icon-maskable-512.png",
+  "webManifestUrl": "https://__HOST__/manifest.webmanifest",
+  "enableNotifications": true,
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "orientation": "portrait",
+  "fallbackType": "customtabs",
+  "signingKey": { "path": "./workhub-release.keystore", "alias": "workhub" },
+  "shortcuts": [
+    { "name": "Search rice", "short_name": "Search", "url": "/#/search" },
+    { "name": "My orders", "short_name": "Orders", "url": "/#/orders" }
+  ]
+}
